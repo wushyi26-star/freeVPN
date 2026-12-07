@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
+- name: 🇨🇿 CZ 01 - xiaohe
   type: vless
-  server: tww.cf.877774.xyz
+  server: 194.58.34.139
   port: 443
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: tw1.bbusxxxh.top
+  servername: aiyawoqushangtoule.dpdns.org
   network: ws
   ws-opts:
-    path: /images
+    path: /pyip=ProxyIP.LV.CMLiussss.net
     headers:
-      Host: tw1.bbusxxxh.top
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
+  - 🇨🇿 CZ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
+  - 🇨🇿 CZ 01 - xiaohe
 rules:
 - MATCH,PROXIES
